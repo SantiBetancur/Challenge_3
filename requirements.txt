@@ -1,8 +1,19 @@
+# --- Análisis (geoReference.ipynb) ---
 pandas
 numpy
-plotly         
-statsmodels     
+plotly
+statsmodels
 scikit-learn
 nbformat
 scipy
 networkx
+
+# --- Ejecución del notebook por línea de comandos ---
+nbclient
+nbconvert
+ipykernel
+
+# --- Generación del informe técnico (informe/) ---
+kaleido      # exporta las figuras Plotly a PNG
+pillow       # calcula el aspecto de las imágenes al maquetar
+reportlab    # construye el PDF
